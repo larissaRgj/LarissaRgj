@@ -1,9 +1,7 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF6A00&height=200&section=header&text=Larissa%20Rodrigues%20Guimar%C3%A3es&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvimento%20%7C%20Dados%20%7C%20Cloud&descAlignY=60&descSize=18" alt="Banner colorido animado com o nome Larissa Rodrigues Guimarães" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF6A00&height=190&section=header&text=Larissa%20Rodrigues%20Guimar%C3%A3es&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Cabeçalho animado em gradiente roxo e laranja" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=E879F9&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+a+Larissa+%F0%9F%91%8B;Estudante+de+tecnologia+%F0%9F%92%BB;Construindo+solu%C3%A7%C3%B5es+com+criatividade+%E2%9C%A8;Dados+%7C+Cloud+%7C+Full+Stack+%F0%9F%9A%80" alt="Animação de texto apresentando Larissa e suas áreas de interesse" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=E879F9&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+a+Larissa+%F0%9F%91%8B;Estudante+de+tecnologia+%F0%9F%92%BB;Criando+solu%C3%A7%C3%B5es+com+dados%2C+cloud+e+c%C3%B3digo+%E2%9C%A8" alt="Animação de apresentação: tecnologia, dados, cloud e desenvolvimento" />
 
   <p>
     <a href="https://github.com/larissaRgj"><img src="https://img.shields.io/badge/GitHub-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -14,7 +12,7 @@
 
 ## 👩‍💻 Sobre mim
 
-Sou estudante de tecnologia com interesse em **dados, computação em nuvem e desenvolvimento full stack**. Gosto de transformar ideias em soluções práticas, aprender coisas novas e criar experiências úteis para as pessoas.
+Sou estudante de tecnologia com interesse em **dados, computação em nuvem e desenvolvimento full stack**. Gosto de transformar ideias em soluções práticas, aprender coisas novas e criar experiências úteis.
 
 - 🎓 Estudante de tecnologia, com foco em inovação e resolução de problemas
 - 📊 Interessada em dados, análise, inteligência de negócios e cloud computing
@@ -25,7 +23,7 @@ Sou estudante de tecnologia com interesse em **dados, computação em nuvem e de
 ## 🛠️ Stack tecnológica
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css,spring,react,nodejs,express,vite,mysql,sqlite,firebase,git,github,vscode,androidstudio&perline=9" alt="Ícones das tecnologias e ferramentas que utilizo" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,python,html,css,spring,react,nodejs,express,vite,mysql,sqlite,firebase,git,github,vscode,androidstudio&perline=9" alt="Ícones das tecnologias que utilizo" />
 </div>
 
 **Linguagens:** Java · JavaScript · TypeScript · SQL · HTML · CSS · Python  
@@ -33,37 +31,50 @@ Sou estudante de tecnologia com interesse em **dados, computação em nuvem e de
 
 ## ✨ Projetos em destaque
 
-### 🎮 Laevatein — Fuga de Marte
-Jogo de ação e plataforma 2D em pixel art, executado no navegador. Ajude um astronauta a escapar de Marte em três fases, enfrentando inimigos e chefes.
+Cada projeto tem sua própria animação e uma descrição rápida das tecnologias e funcionalidades.
 
-- **Tecnologias:** JavaScript, HTML5 Canvas e CSS
-- Três fases, combate, chefes, pontuação e controles para teclado, gamepad e tela sensível ao toque
-- [Ver repositório](https://github.com/larissaRgj/laevatein) · [Baixar o jogo (ZIP)](https://github.com/larissaRgj/laevatein/raw/refs/heads/main/LaevateinFinal.zip)
-
-### 🍓 AçaíBom
-Sistema web para compra e venda de açaí.
-
-- **Tecnologias:** Java, Spring Boot e MySQL
-- Cadastro de clientes e vendedores, gestão de estoque em tempo real e dashboard financeiro
-- Alertas automáticos de produtos e pedidos
-- **Código:** [Backend](https://github.com/larissaRgj/rootsacai) · [Frontend](https://github.com/larissaRgj/rootsacai-frontend)
-- **Deploy:** [Visualizar projeto](https://astonishing-kangaroo-ad206b.netlify.app/)
-
-### 💰 PocketFinance
-Aplicativo mobile para controle financeiro pessoal.
-
-- **Tecnologias:** React Native, TypeScript e Expo
-- Cadastro de receitas e despesas, organização por mês e ano e cálculo automático de saldo
-- **Repositório:** [pocketfinance](https://github.com/larissaRgj/pocketfinance)
-
-### 🏥 Gestão Hospitalar
-Sistema web para gestão de hospitais e clínicas.
-
-- **Tecnologias:** Node.js, Express, React e MySQL
-- Cadastro de pacientes, agendamento de consultas e gerenciamento de médicos e especialidades
-- API REST para consulta e integração de dados
-- **Repositório:** [gestao-hospitalar](https://github.com/larissaRgj/gestao-hospitalar)
-- **Deploy:** [Visualizar projeto](https://gestao-hospitalar-delta.vercel.app)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FF6A00&center=true&vCenter=true&width=420&lines=%F0%9F%8E%AE+Laevatein+%E2%80%94+Fuga+de+Marte" alt="Animação do projeto Laevatein — Fuga de Marte" />
+      </div>
+      <p>Jogo de ação e plataforma 2D em pixel art, executado no navegador. Ajude um astronauta a escapar de Marte em três fases, enfrentando inimigos e chefes.</p>
+      <p><strong>🧰 Tecnologias:</strong> JavaScript · HTML5 Canvas · CSS</p>
+      <p>🎯 Três fases, combate, chefes, pontuação e controles para teclado, gamepad e tela sensível ao toque.</p>
+      <p><a href="https://github.com/larissaRgj/laevatein">📂 Repositório</a> · <a href="https://github.com/larissaRgj/laevatein/raw/refs/heads/main/LaevateinFinal.zip">⬇️ Baixar jogo (ZIP)</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=E100FF&center=true&vCenter=true&width=420&lines=%F0%9F%8D%93+A%C3%A7a%C3%ADBom" alt="Animação do projeto AçaíBom" />
+      </div>
+      <p>Sistema web para compra e venda de açaí, com ferramentas para acompanhar a operação e as finanças.</p>
+      <p><strong>🧰 Tecnologias:</strong> Java · Spring Boot · MySQL</p>
+      <p>📦 Cadastro de clientes e vendedores, estoque em tempo real, dashboard financeiro e alertas de produtos e pedidos.</p>
+      <p><a href="https://github.com/larissaRgj/rootsacai">📂 Backend</a> · <a href="https://github.com/larissaRgj/rootsacai-frontend">🎨 Frontend</a> · <a href="https://astonishing-kangaroo-ad206b.netlify.app/">🚀 Projeto online</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=7F00FF&center=true&vCenter=true&width=420&lines=%F0%9F%92%B0+PocketFinance" alt="Animação do projeto PocketFinance" />
+      </div>
+      <p>Aplicativo mobile para controle financeiro pessoal, com organização de receitas e despesas por mês e ano.</p>
+      <p><strong>🧰 Tecnologias:</strong> React Native · TypeScript · Expo</p>
+      <p>📈 Calcula automaticamente o saldo e ajuda a acompanhar as movimentações.</p>
+      <p><a href="https://github.com/larissaRgj/pocketfinance">📂 Ver repositório</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=420&lines=%F0%9F%8F%A5+Gest%C3%A3o+Hospitalar" alt="Animação do projeto Gestão Hospitalar" />
+      </div>
+      <p>Sistema web para gestão de hospitais e clínicas, com cadastro de pacientes, consultas, médicos e especialidades.</p>
+      <p><strong>🧰 Tecnologias:</strong> Node.js · Express · React · MySQL</p>
+      <p>🔌 API REST para consulta e integração de dados.</p>
+      <p><a href="https://github.com/larissaRgj/gestao-hospitalar">📂 Ver repositório</a> · <a href="https://gestao-hospitalar-delta.vercel.app">🚀 Projeto online</a></p>
+    </td>
+  </tr>
+</table>
 
 ## 📚 Atualmente estudando
 
@@ -83,8 +94,8 @@ Sistema web para gestão de hospitais e clínicas.
 ## 📊 GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=larissaRgj&show_icons=true&theme=dracula&hide_border=true&bg_color=0D1117&title_color=E879F9&icon_color=FF6A00&text_color=FFFFFF" alt="Estatísticas do GitHub de Larissa" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissaRgj&layout=compact&theme=dracula&hide_border=true&bg_color=0D1117&title_color=E879F9&text_color=FFFFFF" alt="Linguagens mais usadas por Larissa" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=larissaRgj&show_icons=true&theme=dracula&hide_border=true&bg_color=0D1117&title_color=E879F9&icon_color=FF6A00&text_color=FFFFFF" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissaRgj&layout=compact&theme=dracula&hide_border=true&bg_color=0D1117&title_color=E879F9&text_color=FFFFFF" alt="Linguagens mais utilizadas" />
 </div>
 
 <div align="center">
@@ -98,6 +109,6 @@ Sistema web para gestão de hospitais e clínicas.
 - E-mail: [lari2792242@gmail.com](mailto:lari2792242@gmail.com)
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF6A00&height=100&section=footer" alt="Rodapé decorativo em gradiente colorido" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:FF6A00&height=100&section=footer&animation=fadeIn" alt="Rodapé decorativo em gradiente colorido" />
   <i>Obrigada pela visita! Vamos construir algo incrível? ✨</i>
 </div>
